@@ -2,6 +2,8 @@
 
 This file governs Codex, Claude Code and any other coding agent working in the WishTrace repository. It is not optional guidance.
 
+GitZohair authorizes @fauzan660 and AI coding agents working on his behalf to access and work with the repository materials under [PERMISSION.md](PERMISSION.md).
+
 ## 1. Mission
 
 Build one reliable, visually distinctive Android flow that turns recipient and occasion context into a grounded gift decision and a verified Prava transaction.
